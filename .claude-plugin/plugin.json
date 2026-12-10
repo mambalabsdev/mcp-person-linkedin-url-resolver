@@ -1,0 +1,46 @@
+{
+  "name": "mamba-person-linkedin-url-resolver",
+  "displayName": "Person LinkedIn URL Resolver",
+  "version": "1.0.2",
+  "description": "MCP server for Person LinkedIn URL Resolver. Find a person's LinkedIn profile URL from their name and company, with a match confidence and a current or former employer flag, read from Google result pages. Never opens LinkedIn. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/person-linkedin-url-resolver",
+  "repository": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "linkedin",
+    "linkedin-url",
+    "people-search",
+    "lead-enrichment"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/person-linkedin-url-resolver",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-person-linkedin-url-resolver/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-person-linkedin-url-resolver": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-person-linkedin-url-resolver@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
