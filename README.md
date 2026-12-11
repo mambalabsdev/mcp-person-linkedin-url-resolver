@@ -79,7 +79,7 @@ Every buyer facing input of the actor, unchanged. Omitted inputs take the actor'
 | `full_name` | string | First and last name |
 | `company_domain` | string | The company domain; give this or `company_name` |
 | `company_name` | string | Optional company name |
-| `job_title` | string | Optional; a small boost when the headline agrees |
+| `job_title` | string | Optional; a small boost when the headline agrees, and the row returns `title_changed` and `snippet_title` so a stale CRM title shows |
 | `location` | string | Optional; a small boost when the snippet agrees |
 | `keywords` | string | Optional extra query words |
 | `persons` | array | Up to 500 lines as `Full Name \| company.com \| job title` |

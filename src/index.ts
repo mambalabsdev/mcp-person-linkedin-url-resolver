@@ -217,7 +217,7 @@ server.registerTool(
       full_name: z.string().optional().describe("The person's first and last name, for example Armon Dadgar."),
       company_domain: z.string().optional().describe("The company domain, for example hashicorp.com. Give this or company_name."),
       company_name: z.string().optional().describe("Optional. The company name as people write it, used instead of the word in the domain."),
-      job_title: z.string().optional().describe("Optional. A headline that agrees gets a small boost."),
+      job_title: z.string().optional().describe("Optional. A headline that agrees gets a small boost, and the row returns title_changed (true when the headline no longer agrees with this title) and snippet_title (the title the headline shows)."),
       location: z.string().optional().describe("Optional city or country. A small boost when the snippet agrees."),
       keywords: z.string().optional().describe("Optional extra words for the Google query."),
       persons: z.array(z.string()).optional().describe("Several persons, one per line as Full Name | company.com | job title. Up to 500."),
