@@ -6,6 +6,8 @@
 
 Give it a person's name and company domain (or company name). Each run reads Google result pages through the Apify Google SERP proxy and returns one row per person with the LinkedIn profile URL, the headline and follower count Google shows, and a match confidence. It never opens LinkedIn and needs no LinkedIn account.
 
+![Person LinkedIn URL Resolver output sample](docs/screenshots/person-linkedin-url-resolver.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
